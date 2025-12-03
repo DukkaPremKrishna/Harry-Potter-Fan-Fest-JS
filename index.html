@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://fonts.cdnfonts.com/css/harry-potter" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+    <title>Harry Potter Fest</title>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <nav>
+        <div id="menu-bar"><i class="fa-solid fa-bars"></i></div>
+        <div id="nav-left">
+          <a href="#about">About</a>
+          <a href="#guestbox">Guests</a>
+          <a href="#storeContainer">Shop</a>
+        </div>
+        <div id="logo">
+          <img id="hp-blogo" src="./Images/HarryName.png" alt="" />
+          <img id="hplogo" src="./Images/hplogo.png" alt="">
+        </div>
+        <div id="ticket">
+          <button id="btn-ticket" onclick="openTickets()">Buy Now</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Section -->
+    <section id="Main">
+      <div id="date">
+        <img id="mainImg" src="./Images/letter.png" alt="" />
+      </div>
+      <div id="hp">
+        <h1 class="hp-title">Harry</h1>
+        <h1 class="hp-title">Potter,</h1>
+        <h1 class="hp-title">Fest</h1>
+      </div>
+      <div class="photo-box">
+        <img id="photo" class="photo" />
+      </div>
+      <button onclick="shuffle()" id="btn-shuffle">
+        <i class="fa-solid fa-shuffle"></i>Shuffle
+      </button>
+    </section>
+
+    <!-- Band -->
+    <div id="band">
+      <div id="text"></div>
+    </div>
+
+    <!-- Video Box -->
+    <div id="videoContainer"></div>
+
+    <!-- Guest -->
+    <div id="guestbox">
+      <div class="left">
+        <h1>Guests of the Fest</h1>
+      </div>
+      <div class="right" id="guestList"></div>
+    </div>
+
+    <!-- Store -->
+    <div class="store-wrapper">
+      <h1 class="store-title">🪄 Wizarding Store</h1>
+      <div id="storeContainer" class="store"></div>
+    </div>
+
+    <!-- About -->
+    <div id="about"></div>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <h3>See You There</h3>
+      <input type="text" id="name" placeholder="Your Name" />
+      <input type="email" id="email" placeholder="Your Email" />
+      <button onclick="submitForm()">Get Updates</button>
+
+      <p id="message" style="margin-top: 10px"></p>
+    </footer>
+  </body>
+  <script src="./script.js"></script>
+</html>
